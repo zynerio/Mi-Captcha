@@ -19,21 +19,27 @@ responsive — todo en español y sin dependencias externas.
 
 | | |
 |---|---|
-| ![Widget embebido en un formulario](public/assets/img/docs/widget-demo.png) | ![Acceso al panel con captcha](public/assets/img/docs/login.png) |
+| Widget embebido en un formulario <img width="884" height="894" alt="widget-demo" src="https://github.com/user-attachments/assets/e6ae8e60-4202-4fa2-841f-7c80006246da" />
+|Acceso al panel con captcha <img width="884" height="894" alt="login" src="https://github.com/user-attachments/assets/6d871781-e51b-4500-a9d2-1fd2710c7a4f" />
+|
 | **Widget en un formulario de ejemplo** | **Acceso al panel (con captcha)** |
 
 **Dashboard** con estadísticas, serie de 7 días, fallos recientes y motivos de fallo:
 
-![Dashboard](public/assets/img/docs/dashboard.png)
+<img width="884" height="849" alt="dashboard" src="https://github.com/user-attachments/assets/f7a3dfa4-f779-492e-8376-0e9d9d5d3ba8" />
+
 
 **Auditoría de intentos** con filtros por clave, resultado, motivo y periodo:
 
-![Auditoría](public/assets/img/docs/auditoria.png)
+<img width="884" height="849" alt="auditoria" src="https://github.com/user-attachments/assets/98d1c62f-2222-4e73-a6fd-a97d9c922b92" />
+
 
 **Claves API** y **Ajustes** con vista previa en vivo del widget:
 
-![Claves API](public/assets/img/docs/claves-api.png)
-![Ajustes del captcha y del widget](public/assets/img/docs/ajustes.png)
+<img width="884" height="849" alt="claves-api" src="https://github.com/user-attachments/assets/43aca5cc-e9a6-4ed1-8017-cc3a09fe59bb" />
+
+<img width="884" height="894" alt="ajustes" src="https://github.com/user-attachments/assets/6f392dde-7304-4a73-804f-2fe69d5caad5" />
+
 
 ## Índice
 
