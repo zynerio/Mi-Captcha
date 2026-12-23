@@ -15,9 +15,30 @@ responsive — todo en español y sin dependencias externas.
 <script src="https://tu-servidor.com/api/widget.js" defer></script>
 ```
 
+## Vista previa
+
+| | |
+|---|---|
+| ![Widget embebido en un formulario](public/assets/img/docs/widget-demo.png) | ![Acceso al panel con captcha](public/assets/img/docs/login.png) |
+| **Widget en un formulario de ejemplo** | **Acceso al panel (con captcha)** |
+
+**Dashboard** con estadísticas, serie de 7 días, fallos recientes y motivos de fallo:
+
+![Dashboard](public/assets/img/docs/dashboard.png)
+
+**Auditoría de intentos** con filtros por clave, resultado, motivo y periodo:
+
+![Auditoría](public/assets/img/docs/auditoria.png)
+
+**Claves API** y **Ajustes** con vista previa en vivo del widget:
+
+![Claves API](public/assets/img/docs/claves-api.png)
+![Ajustes del captcha y del widget](public/assets/img/docs/ajustes.png)
+
 ## Índice
 
 - [Características](#características)
+- [Vista previa](#vista-previa)
 - [Requisitos](#requisitos)
 - [Instalación rápida](#instalación-rápida)
 - [Integración en 30 segundos](#integración-en-30-segundos)
@@ -193,6 +214,7 @@ micaptcha/
 ├── docs/            # documentación en Markdown
 ├── Backups/         # respaldos y zips de release (local)
 ├── prelogs/         # logos originales del proyecto
+├── crear_release.bat # creador de releases y respaldos
 └── install.php      # asistente de instalación + actualización de emergencia
 ```
 
