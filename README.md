@@ -17,12 +17,15 @@ responsive — todo en español y sin dependencias externas.
 
 ## Vista previa
 
-| | |
-|---|---|
-| Widget embebido en un formulario <img width="884" height="894" alt="widget-demo" src="https://github.com/user-attachments/assets/e6ae8e60-4202-4fa2-841f-7c80006246da" />
-|Acceso al panel con captcha <img width="884" height="894" alt="login" src="https://github.com/user-attachments/assets/6d871781-e51b-4500-a9d2-1fd2710c7a4f" />
-|
-| **Widget en un formulario de ejemplo** | **Acceso al panel (con captcha)** |
+
+**Widget en un formulario de ejemplo** 
+
+<img width="884" height="894" alt="widget-demo" src="https://github.com/user-attachments/assets/e6ae8e60-4202-4fa2-841f-7c80006246da" />
+
+**Acceso al panel (con captcha)** 
+
+<img width="884" height="894" alt="login" src="https://github.com/user-attachments/assets/6d871781-e51b-4500-a9d2-1fd2710c7a4f" />
+
 
 **Dashboard** con estadísticas, serie de 7 días, fallos recientes y motivos de fallo:
 
